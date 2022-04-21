@@ -6,4 +6,5 @@ Below are the `npm` packages used for this project.
 @mui/icons-material 
 formik 
 yup
+react-router-dom@6
 ```
