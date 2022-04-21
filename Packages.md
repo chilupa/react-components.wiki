@@ -1,6 +1,4 @@
-Welcome to the react-components wiki!
-
-Packages used for this project
+Below are the `npm` packages used for this project.
 ```
 @mui/material
 @emotion/react 
